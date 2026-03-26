@@ -39,6 +39,15 @@ input {
 .block-container {
     padding: 2rem 3rem;
 }
+section[data-testid="stSidebar"] {
+    background-color: #111827 !important;
+    color: #E5E7EB !important;
+}
+
+/* Sidebar text */
+section[data-testid="stSidebar"] * {
+    color: #E5E7EB !important;
+}
 
 /* 🧾 Clean Card */
 .glass {
